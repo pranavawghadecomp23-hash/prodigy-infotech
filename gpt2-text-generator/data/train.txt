@@ -1,0 +1,3 @@
+Hello, how are you?
+I am learning AI and fine-tuning GPT-2.
+This is my first AI project.
